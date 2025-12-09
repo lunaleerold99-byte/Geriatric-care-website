@@ -1,0 +1,1 @@
+console.log("GeriCare site loaded.");
